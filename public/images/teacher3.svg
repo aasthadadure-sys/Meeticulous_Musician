@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263c50"/><stop offset="1" stop-color="#6374a9"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="850" fill="url(#bg)"/><circle cx="930" cy="160" r="350" fill="url(#glow)"/>
+    <path d="M0 690 Q300 570 600 700 T1200 650 V850 H0Z" fill="#090914" opacity=".32"/>
+    <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><circle cx="180" cy="150" r="95"/><circle cx="180" cy="150" r="135"/><path d="M0 390 Q300 240 600 390 T1200 360"/></g>
+    
+<circle cx="600" cy="270" r="130" fill="#b97d5d"/><path d="M470 260 Q460 90 610 100 Q755 100 735 290 Q680 180 560 190Z" fill="#1b1a28"/><path d="M350 760 Q370 430 600 430 Q830 430 850 760Z" fill="#5576a6"/>
+    <text x="78" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">PIANO MENTOR</text>
+    <text x="82" y="778" fill="#eee7ff" font-family="Arial,sans-serif" font-size="25">Technique • Music theory • Joy</text>
+    </svg>

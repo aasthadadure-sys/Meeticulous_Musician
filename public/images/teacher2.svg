@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4a2948"/><stop offset="1" stop-color="#a76b86"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="850" fill="url(#bg)"/><circle cx="930" cy="160" r="350" fill="url(#glow)"/>
+    <path d="M0 690 Q300 570 600 700 T1200 650 V850 H0Z" fill="#090914" opacity=".32"/>
+    <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><circle cx="180" cy="150" r="95"/><circle cx="180" cy="150" r="135"/><path d="M0 390 Q300 240 600 390 T1200 360"/></g>
+    
+<circle cx="600" cy="270" r="130" fill="#d9a17f"/><path d="M470 270 Q420 70 610 90 Q800 110 730 330 Q690 180 570 180Z" fill="#261b2b"/><path d="M350 760 Q370 430 600 430 Q830 430 850 760Z" fill="#c56c8c"/>
+    <text x="78" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">VOCAL COACH</text>
+    <text x="82" y="778" fill="#eee7ff" font-family="Arial,sans-serif" font-size="25">Find your voice • Build confidence</text>
+    </svg>

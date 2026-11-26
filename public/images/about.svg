@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#192c48"/><stop offset="1" stop-color="#7250a7"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="850" fill="url(#bg)"/><circle cx="930" cy="160" r="350" fill="url(#glow)"/>
+    <path d="M0 690 Q300 570 600 700 T1200 650 V850 H0Z" fill="#090914" opacity=".32"/>
+    <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><circle cx="180" cy="150" r="95"/><circle cx="180" cy="150" r="135"/><path d="M0 390 Q300 240 600 390 T1200 360"/></g>
+    
+<g transform="translate(150 130)">
+ <circle cx="260" cy="150" r="95" fill="#dca77f"/><path d="M165 155 Q160 35 270 45 Q365 48 360 165 Q320 90 240 110 Q205 145 165 155" fill="#211a2e"/>
+ <path d="M110 570 Q115 290 260 280 Q420 290 425 570Z" fill="#8b65ed"/>
+ <circle cx="640" cy="185" r="88" fill="#9e654b"/><path d="M552 185 Q540 70 650 90 Q735 105 730 205 Q690 140 630 145Z" fill="#171321"/>
+ <path d="M490 570 Q500 315 640 300 Q790 310 800 570Z" fill="#e5a65d"/>
+ <path d="M370 490 Q450 420 535 490" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round"/>
+</g>
+    <text x="78" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">LEARN • PRACTICE • GROW</text>
+    <text x="82" y="778" fill="#eee7ff" font-family="Arial,sans-serif" font-size="25">A welcoming space for every music lover</text>
+    </svg>

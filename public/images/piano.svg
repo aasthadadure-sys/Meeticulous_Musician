@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b3b4a"/><stop offset="1" stop-color="#5c65a7"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="850" fill="url(#bg)"/><circle cx="930" cy="160" r="350" fill="url(#glow)"/>
+    <path d="M0 690 Q300 570 600 700 T1200 650 V850 H0Z" fill="#090914" opacity=".32"/>
+    <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><circle cx="180" cy="150" r="95"/><circle cx="180" cy="150" r="135"/><path d="M0 390 Q300 240 600 390 T1200 360"/></g>
+    
+<g transform="translate(190 240)"><rect x="0" y="0" width="820" height="300" rx="18" fill="#11111b" stroke="#fff" stroke-width="9"/><rect x="28" y="25" width="764" height="245" fill="#f8f4eb"/><g stroke="#222" stroke-width="4">{''.join(f'<path d="M{x} 25V270"/>' for x in range(90,780,68))}</g><g fill="#171522">{''.join(f'<rect x="{x}" y="25" width="42" height="145" rx="5"/>' for x in [70,138,274,342,410,546,614,682])}</g><path d="M50 300V390 M770 300V390" stroke="#171522" stroke-width="28"/></g>
+    <text x="78" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">PIANO</text>
+    <text x="82" y="778" fill="#eee7ff" font-family="Arial,sans-serif" font-size="25">Melody • Harmony • Expression</text>
+    </svg>
